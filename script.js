@@ -3,6 +3,7 @@ const translations = {
     title: "DondeCabrero",
     pageTitle: "DondeCabrero – Fresh, healthy goat milk near you",
     subtitle: "Wonderful, fresh, healthy milk.",
+    heroPitch: "Fresh milk.<br>Healthy and good.",
     heroText: "Fresh goat milk is easy to digest, naturally gentle, and full of protein and calcium. Cabreros walk Guatemala City with milk that left the goat the same day. DondeCabrero shows you who is selling nearby so you can get it while it is still fresh.",
     ctaDownload: "Find fresh milk",
     installGuide: "How to add it to your home screen →",
@@ -30,6 +31,7 @@ const translations = {
     title: "DondeCabrero",
     pageTitle: "DondeCabrero – Leche de cabra fresca y saludable cerca de ti",
     subtitle: "Leche fresca, rica y saludable.",
+    heroPitch: "Leche fresca.<br>Rica y saludable.",
     heroText: "La leche de cabra fresca es fácil de digerir, naturalmente suave y rica en proteína y calcio. Los cabreros recorren Ciudad de Guatemala con leche del mismo día. DondeCabrero te muestra quién está vendiendo cerca para que la consigas mientras sigue fresca.",
     ctaDownload: "Encontrar leche fresca",
     installGuide: "Cómo agregarla a tu pantalla de inicio →",
@@ -64,6 +66,12 @@ function setLang(lang) {
     const key = el.getAttribute('data-i18n');
     if (translations[lang] && translations[lang][key] && !Array.isArray(translations[lang][key])) {
       el.textContent = translations[lang][key];
+    }
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    const key = el.getAttribute('data-i18n-html');
+    if (translations[lang] && translations[lang][key]) {
+      el.innerHTML = translations[lang][key];
     }
   });
   const list = document.getElementById('benefits-list');
