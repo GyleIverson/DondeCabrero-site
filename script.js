@@ -1,57 +1,57 @@
 const translations = {
   en: {
     title: "DondeCabrero",
-    pageTitle: "DondeCabrero – Find fresh goat milk near you",
-    subtitle: "Where is the cabrero? Fresh goat milk near you",
-    heroText: "Hundreds of cabreros roam Guatemala City selling fresh goat milk. DondeCabrero shows you their real-time location and predicts when they will be near you. Install the PWA and never guess the route again.",
-    ctaDownload: "Install PWA",
+    pageTitle: "DondeCabrero – Fresh, healthy goat milk near you",
+    subtitle: "Wonderful, fresh, healthy milk.",
+    heroText: "Fresh goat milk is easy to digest, naturally gentle, and full of protein and calcium. Cabreros walk Guatemala City with milk that left the goat the same day. DondeCabrero shows you who is selling nearby so you can get it while it is still fresh.",
+    ctaDownload: "Find fresh milk",
     installGuide: "How to add it to your home screen →",
-    howTitle: "How it works",
-    forDrinkers: "For Drinkers",
-    forDrinkersText: "Open the app, see the map, and get alerts when a shepherd is nearby or coming soon. Get fresh milk without searching.",
-    forCabreros: "The Cabreros",
-    forCabrerosText: "Shepherds share their route from the Cabrero App. You only see where they are and when they arrive.",
-    benefitsTitle: "Why DondeCabrero?",
+    howTitle: "Why fresh goat milk",
+    forDrinkers: "Gentle and nourishing",
+    forDrinkersText: "Many people find goat milk easier on the stomach than cow milk. Smaller fat particles make it naturally smooth. A simple cup is protein, calcium, and everyday nourishment.",
+    forCabreros: "Fresh from the street",
+    forCabrerosText: "Open the map and see cabreros who are selling right now. No long storage, no guessing. Fresh milk, close to you.",
+    benefitsTitle: "What you get",
     benefits: [
-      "Real-time map of nearby cabreros",
-      "Arrival prediction based on their routes",
-      "Install as a PWA: works on your phone without an app store",
-      "Supports local goat milk producers"
+      "Fresh milk from the same day",
+      "Easier to digest for many people",
+      "Protein and calcium in a simple cup",
+      "See who is selling nearby, right now"
     ],
-    footerNote: "PWA available now. Works on Android and iOS. Hosted on GitHub & Cloudflare.",
+    footerNote: "Open the app and find fresh milk near you.",
     termsLink: "Terms of Use",
     privacyLink: "Privacy Policy",
     back: "← Back to DondeCabrero",
     installTitle: "How to install DondeCabrero on your phone",
     installIntro: "Add DondeCabrero to your home screen to use it like a normal app. No app store needed.",
-    installNote: "Once installed, open it from the icon on your home screen. It works with partial offline support and updates automatically."
+    installNote: "Once installed, open it from the icon on your home screen."
   },
   es: {
     title: "DondeCabrero",
-    pageTitle: "DondeCabrero – Encuentra leche de cabra fresca cerca de ti",
-    subtitle: "¿Dónde está el cabrero? Leche fresca cerca de ti",
-    heroText: "Cientos de cabreros recorren Ciudad de Guatemala vendiendo leche de cabra fresca. DondeCabrero te muestra su ubicación en tiempo real y predice cuándo pasarán cerca de ti. Instala la PWA y nunca más adivines la ruta.",
-    ctaDownload: "Instalar PWA",
+    pageTitle: "DondeCabrero – Leche de cabra fresca y saludable cerca de ti",
+    subtitle: "Leche fresca, rica y saludable.",
+    heroText: "La leche de cabra fresca es fácil de digerir, naturalmente suave y rica en proteína y calcio. Los cabreros recorren Ciudad de Guatemala con leche del mismo día. DondeCabrero te muestra quién está vendiendo cerca para que la consigas mientras sigue fresca.",
+    ctaDownload: "Encontrar leche fresca",
     installGuide: "Cómo agregarla a tu pantalla de inicio →",
-    howTitle: "Cómo funciona",
-    forDrinkers: "Para Bebedores",
-    forDrinkersText: "Abre la app, ve el mapa y recibe alertas cuando un cabrero esté cerca o llegue pronto. Compra leche fresca sin buscar.",
-    forCabreros: "Los Cabreros",
-    forCabrerosText: "Los cabreros comparten su ruta desde la App Cabrero. Tú solo ves dónde están y cuándo llegan.",
-    benefitsTitle: "¿Por qué DondeCabrero?",
+    howTitle: "Por qué leche de cabra fresca",
+    forDrinkers: "Suave y nutritiva",
+    forDrinkersText: "A muchas personas les cae mejor que la leche de vaca. Sus partículas de grasa son más pequeñas y por eso es naturalmente suave. Un vaso sencillo es proteína, calcio y alimento de todos los días.",
+    forCabreros: "Fresca de la calle",
+    forCabrerosText: "Abre el mapa y ve a los cabreros que están vendiendo ahora. Sin guarda larga, sin adivinar. Leche fresca, cerca de ti.",
+    benefitsTitle: "Lo que recibes",
     benefits: [
-      "Mapa en tiempo real de cabreros cercanos",
-      "Predicción de llegada según sus rutas",
-      "Instala como PWA: funciona en el teléfono sin tienda",
-      "Apoya a productores locales de leche de cabra"
+      "Leche fresca del mismo día",
+      "Más fácil de digerir para muchas personas",
+      "Proteína y calcio en un vaso sencillo",
+      "Ve quién está vendiendo cerca, ahora mismo"
     ],
-    footerNote: "PWA disponible ahora. Funciona en Android e iOS. Alojado en GitHub y Cloudflare.",
+    footerNote: "Abre la app y encuentra leche fresca cerca de ti.",
     termsLink: "Términos de Uso",
     privacyLink: "Política de Privacidad",
     back: "← Volver a DondeCabrero",
     installTitle: "Cómo instalar DondeCabrero en tu teléfono",
     installIntro: "Agrega DondeCabrero a tu pantalla de inicio para usarla como una app normal. No necesitas tienda de aplicaciones.",
-    installNote: "Una vez instalada, ábrela desde el ícono en tu pantalla de inicio. Funciona sin conexión parcial y recibe actualizaciones automáticamente."
+    installNote: "Una vez instalada, ábrela desde el ícono en tu pantalla de inicio."
   }
 };
 
@@ -66,7 +66,6 @@ function setLang(lang) {
       el.textContent = translations[lang][key];
     }
   });
-  // Update benefits list if present
   const list = document.getElementById('benefits-list');
   if (list) {
     list.innerHTML = '';
@@ -80,7 +79,6 @@ function setLang(lang) {
     btn.classList.toggle('active', btn.dataset.lang === lang);
   });
   document.documentElement.lang = lang;
-  // Title is handled via data-i18n on the <title> element
   if (typeof window.onLangChange === 'function') window.onLangChange(lang);
 }
 
@@ -89,6 +87,5 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('.lang-switch button').forEach(btn => {
     btn.addEventListener('click', () => setLang(btn.dataset.lang));
   });
-  // Allow legal pages to hook in
   if (typeof window.onLangChange === 'function') window.onLangChange(currentLang);
 });
