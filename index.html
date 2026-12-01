@@ -6,6 +6,37 @@
   <title data-i18n="pageTitle">DondeCabrero – Encuentra leche de cabra fresca cerca de ti</title>
   <meta name="description" content="Leche de cabra fresca y saludable cerca de ti. Ve quién está vendiendo ahora en Ciudad de Guatemala.">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .hero-video-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 360px;
+      margin: 1.5rem auto;
+    }
+    .hero-video {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    }
+    .hero-pitch-overlay {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 12%;
+      text-align: center;
+      color: #fff;
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.45;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.85), 0 0 2px rgba(0,0,0,0.9);
+      padding: 0 1rem;
+      pointer-events: none;
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -22,7 +53,12 @@
     <div class="container">
       <h1 data-i18n="title">DondeCabrero</h1>
       <p class="subtitle" data-i18n="subtitle">Leche fresca, rica y saludable.</p>
-      <img src="imagine_images/bJHSn.jpg" alt="Goat shepherd with herd in Guatemala City" class="hero-img">
+      <div class="hero-video-wrap">
+        <video class="hero-video" autoplay muted loop playsinline controls poster="imagine_images/hero.jpg" aria-label="DondeCabrero pitch video">
+          <source src="imagine_images/hero.mp4" type="video/mp4">
+        </video>
+        <div class="hero-pitch-overlay" data-i18n-html="heroPitch">Leche fresca.<br>Rica y saludable.</div>
+      </div>
       <p data-i18n="heroText">La leche de cabra fresca es fácil de digerir, naturalmente suave y rica en proteína y calcio. DondeCabrero te muestra quién está vendiendo cerca para que la consigas mientras sigue fresca.</p>
       <a href="https://leche.dondecabrero.app" class="cta" data-i18n="ctaDownload" target="_blank" rel="noopener">Encontrar leche fresca</a>
       <p style="margin-top: 0.8rem;"><a href="install.html" data-i18n="installGuide" style="color: var(--primary); font-weight: 600;">Cómo agregarla a tu pantalla de inicio →</a></p>
