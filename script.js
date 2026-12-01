@@ -87,6 +87,11 @@ function setLang(lang) {
     btn.classList.toggle('active', btn.dataset.lang === lang);
   });
   document.documentElement.lang = lang;
+  document.querySelectorAll('a.cta[href*="dondecabrero.app"]').forEach(a => {
+    const url = new URL(a.getAttribute('href'), window.location.origin);
+    url.searchParams.set('lang', lang);
+    a.href = url.toString();
+  });
   if (typeof window.onLangChange === 'function') window.onLangChange(lang);
 }
 
