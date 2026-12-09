@@ -20,6 +20,11 @@ const translations = {
       "Protein and calcium in a simple cup",
       "See who is selling nearby, right now"
     ],
+    testimonialsTitle: "Drinkers talking about the app",
+    testimonial1: "“I couldn’t find fresh goat milk – now I have it every day – it’s so good.”",
+    testimonial2: "“Now I can see when Josue or Luis are near me and I can get my tasty fresh goat milk”",
+    testimonial3: "“My kids can’t handle cow milk – since finding fresh goat milk, they are growing like weeds.”",
+    testimonial4: "“Tell your friends – the DondeCabrero App is great!”",
     footerNote: "Open the app and find fresh milk near you.",
     termsLink: "Terms of Use",
     privacyLink: "Privacy Policy",
@@ -49,6 +54,11 @@ const translations = {
       "Proteína y calcio en un vaso sencillo",
       "Ve quién está vendiendo cerca, ahora mismo"
     ],
+    testimonialsTitle: "Bebedores hablando sobre la app",
+    testimonial1: "“No podía encontrar leche de cabra fresca. Ahora la tengo todos los días. ¡Está tan rica!”",
+    testimonial2: "“Ahora puedo ver cuándo Josué o Luis están cerca y puedo conseguir mi rica leche de cabra fresca”",
+    testimonial3: "“Mis hijos no toleran la leche de vaca. Desde que encontré leche de cabra fresca, están creciendo como hierba”",
+    testimonial4: "“¡Dile a tus amigos - la app DondeCabrero es genial!”",
     footerNote: "Abre la app y encuentra leche fresca cerca de ti.",
     termsLink: "Términos de Uso",
     privacyLink: "Política de Privacidad",
