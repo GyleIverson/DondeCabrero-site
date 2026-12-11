@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://dondecabrero.app/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://dondecabrero.app/imagine_images/hero.jpg</video:thumbnail_loc>
+      <video:title>DondeCabrero – Encuentra leche de cabra fresca cerca de ti</video:title>
+      <video:description>Pitch video for DondeCabrero: find fresh goat milk nearby in Guatemala City.</video:description>
+      <video:content_loc>https://dondecabrero.app/imagine_images/hero.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-11-27T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://dondecabrero.app/imagine_images/still-office-worker.jpg</video:thumbnail_loc>
+      <video:title>Testimonial: Ahora la tengo todos los días</video:title>
+      <video:description>Drinker testimonial about finding fresh goat milk with DondeCabrero.</video:description>
+      <video:content_loc>https://dondecabrero.app/imagine_videos/jGuHV.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-11-27T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://dondecabrero.app/imagine_images/still-tradesman.jpg</video:thumbnail_loc>
+      <video:title>Testimonial: Puedo ver cuándo están cerca</video:title>
+      <video:description>Drinker testimonial: can see when shepherds are nearby.</video:description>
+      <video:content_loc>https://dondecabrero.app/imagine_videos/nerJV.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-11-27T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://dondecabrero.app/imagine_images/still-mother.jpg</video:thumbnail_loc>
+      <video:title>Testimonial: Mis hijos no toleran la leche de vaca</video:title>
+      <video:description>Drinker testimonial about children and fresh goat milk.</video:description>
+      <video:content_loc>https://dondecabrero.app/imagine_videos/ttMTL.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-11-27T00:00:00-06:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://dondecabrero.app/imagine_images/still-indigenous-woman.jpg</video:thumbnail_loc>
+      <video:title>Testimonial: La app DondeCabrero es genial</video:title>
+      <video:description>Drinker testimonial recommending DondeCabrero.</video:description>
+      <video:content_loc>https://dondecabrero.app/imagine_videos/5SeDq.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-11-27T00:00:00-06:00</video:publication_date>
+    </video:video>
+  </url>
+</urlset>
