@@ -9,7 +9,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title data-i18n="pageTitle">DondeCabrero – Encuentra leche de cabra fresca cerca de ti</title>
-  <meta name="description" content="Leche de cabra fresca y saludable cerca de ti. Ve quién está vendiendo ahora en Ciudad de Guatemala.">
+  <meta name="description" content="Encuentra leche de cabra fresca cerca de ti en Ciudad de Guatemala. Ve qué cabreros están vendiendo ahora y cuándo pasarán cerca.">
   <link rel="stylesheet" href="styles.css">
   <style>
     .hero-video-wrap {
@@ -121,6 +121,59 @@
     "embedUrl": "https://dondecabrero.app/"
   }
 ]
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://dondecabrero.app/#organization",
+      "name": "DondeCabrero",
+      "url": "https://dondecabrero.app/",
+      "logo": "https://dondecabrero.app/imagine_images/d5Y8Q.jpg",
+      "description": "Find fresh goat milk near you in Guatemala City. See which cabreros are selling now and when they will be nearby.",
+      "sameAs": ["https://cabrero.app/"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://dondecabrero.app/#website",
+      "url": "https://dondecabrero.app/",
+      "name": "DondeCabrero",
+      "publisher": {"@id": "https://dondecabrero.app/#organization"},
+      "inLanguage": ["es", "en"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo encuentro leche de cabra fresca?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Abre DondeCabrero, ve el mapa y mira qué cabreros están vendiendo ahora y cuándo pasarán cerca de ti."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es gratis para los bebedores?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. DondeCabrero es gratuita para quienes buscan leche de cabra fresca."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Funciona en toda Ciudad de Guatemala?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, cubre Ciudad de Guatemala y zonas cercanas donde hay cabreros activos."
+          }
+        }
+      ]
+    }
+  ]
+}
 </script>
 </head>
 <body>
