@@ -1,7 +1,8 @@
 # DondeCabrero promo site
-# Sitemap for search engines
+# Sitemaps for search engines
 
 Sitemap: https://dondecabrero.app/sitemap.xml
+Sitemap: https://dondecabrero.app/video-sitemap.xml
 
 User-agent: *
 Allow: /
