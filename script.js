@@ -32,7 +32,14 @@ const translations = {
     back: "← Back to DondeCabrero",
     installTitle: "How to install DondeCabrero on your phone",
     installIntro: "Add DondeCabrero to your home screen to use it like a normal app. No app store needed.",
-    installNote: "Once installed, open it from the icon on your home screen."
+    installNote: "Once installed, open it from the icon on your home screen.",
+    faqTitle: "Frequently asked questions",
+    faq1q: "How do I find fresh goat milk?",
+    faq1a: "Open DondeCabrero, look at the map, and see which cabreros are selling right now and when they will pass near you.",
+    faq2q: "Is it free for drinkers?",
+    faq2a: "Yes. DondeCabrero is free for people looking for fresh goat milk.",
+    faq3q: "Does it work all over Guatemala City?",
+    faq3a: "Yes, it covers Guatemala City and nearby areas where cabreros are active."
   },
   es: {
     title: "DondeCabrero",
@@ -67,7 +74,14 @@ const translations = {
     back: "← Volver a DondeCabrero",
     installTitle: "Cómo instalar DondeCabrero en tu teléfono",
     installIntro: "Agrega DondeCabrero a tu pantalla de inicio para usarla como una app normal. No necesitas tienda de aplicaciones.",
-    installNote: "Una vez instalada, ábrela desde el ícono en tu pantalla de inicio."
+    installNote: "Una vez instalada, ábrela desde el ícono en tu pantalla de inicio.",
+    faqTitle: "Preguntas frecuentes",
+    faq1q: "¿Cómo encuentro leche de cabra fresca?",
+    faq1a: "Abre DondeCabrero, ve el mapa y mira qué cabreros están vendiendo ahora y cuándo pasarán cerca de ti.",
+    faq2q: "¿Es gratis para los bebedores?",
+    faq2a: "Sí. DondeCabrero es gratuita para quienes buscan leche de cabra fresca.",
+    faq3q: "¿Funciona en toda Ciudad de Guatemala?",
+    faq3a: "Sí, cubre Ciudad de Guatemala y zonas cercanas donde hay cabreros activos."
   }
 };
 
