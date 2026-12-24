@@ -1,7 +1,7 @@
 const translations = {
   en: {
-    title: "DondeCabrero",
-    pageTitle: "DondeCabrero – Fresh, healthy goat milk near you",
+    title: "DondeCabrero App",
+    pageTitle: "DondeCabrero App – Fresh, healthy goat milk near you",
     subtitle: "Wonderful, fresh, healthy milk.",
     heroPitch: "Fresh milk.<br>Healthy and good.",
     heroText: "Fresh goat milk is easy to digest, naturally gentle, and full of protein and calcium. Cabreros walk Guatemala City with milk that left the goat the same day. DondeCabrero shows you who is selling nearby so you can get it while it is still fresh.",
@@ -42,8 +42,8 @@ const translations = {
     faq3a: "Yes, it covers Guatemala City and nearby areas where cabreros are active."
   },
   es: {
-    title: "DondeCabrero",
-    pageTitle: "DondeCabrero – Leche de cabra fresca y saludable cerca de ti",
+    title: "DondeCabrero App",
+    pageTitle: "DondeCabrero App – Leche de cabra fresca y saludable cerca de ti",
     subtitle: "Leche fresca, rica y saludable.",
     heroPitch: "Leche fresca.<br>Rica y saludable.",
     heroText: "La leche de cabra fresca es fácil de digerir, naturalmente suave y rica en proteína y calcio. Los cabreros recorren Ciudad de Guatemala con leche del mismo día. DondeCabrero te muestra quién está vendiendo cerca para que la consigas mientras sigue fresca.",
