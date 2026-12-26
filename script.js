@@ -1,5 +1,13 @@
 const translations = {
   en: {
+    gateTitle: "What are you looking for?",
+    gateBody: "Choose to go to the right site.",
+    gateSell: "I sell goat milk",
+    gateBuy: "I want goat milk",
+    gateTitle: "¿Qué buscas?",
+    gateBody: "Elige para ir al sitio correcto.",
+    gateSell: "Vendo leche de cabra",
+    gateBuy: "Quiero leche de cabra",
     title: "DondeCabrero App",
     pageTitle: "DondeCabrero App – Fresh, healthy goat milk near you",
     subtitle: "Wonderful, fresh, healthy milk.",
