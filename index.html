@@ -96,6 +96,13 @@
       padding: 0.7rem 1rem; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 1rem;
     }
     .gate-btns .primary { background: #6ecf9a; color: #1a1a1a; border: none; }
+    
+    .gate-lang { display: flex; justify-content: flex-end; gap: 0.4rem; margin-bottom: 0.75rem; }
+    .gate-lang button {
+      background: transparent; border: 1px solid #6ecf9a; color: #1a1a1a;
+      padding: 0.2rem 0.5rem; border-radius: 4px; cursor: pointer; font-weight: 600; font-size: 0.85rem;
+    }
+    .gate-lang button.active { background: #6ecf9a; }
     .gate-btns .secondary { background: #fff; color: #1a1a1a; border: 1px solid #ccc; }
   </style>
 <script type="application/ld+json">
@@ -216,6 +223,10 @@
 
   <div class="gate" id="gate" style="display:none;">
     <div class="gate-box">
+      <div class="gate-lang">
+        <button data-lang="es" class="active">ES</button>
+        <button data-lang="en">EN</button>
+      </div>
       <h2 data-i18n="gateTitle">¿Qué buscas?</h2>
       <p data-i18n="gateBody">Elige para ir al sitio correcto.</p>
       <div class="gate-btns">
@@ -365,6 +376,14 @@
   if (!stored) {
     gate.style.display = 'flex';
   }
+  var gateLang = document.querySelectorAll('.gate-lang button');
+  gateLang.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var lang = btn.dataset.lang;
+      if (window.setLanguage) window.setLanguage(lang);
+      gateLang.forEach(function(b) { b.classList.toggle('active', b.dataset.lang === lang); });
+    });
+  });
   document.getElementById('gateBuy').addEventListener('click', function() {
     localStorage.setItem(KEY, 'drinker');
     gate.style.display = 'none';
