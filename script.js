@@ -96,6 +96,7 @@ const translations = {
 let currentLang = localStorage.getItem('dondecabreo-lang') || 'es';
 
 function setLang(lang) {
+  window.setLanguage = setLang;
   currentLang = lang;
   localStorage.setItem('dondecabreo-lang', lang);
   document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -131,6 +132,7 @@ function setLang(lang) {
   if (typeof window.onLangChange === 'function') window.onLangChange(lang);
 }
 
+window.setLanguage = setLang;
 document.addEventListener('DOMContentLoaded', () => {
   setLang(currentLang);
   document.querySelectorAll('.lang-switch button').forEach(btn => {

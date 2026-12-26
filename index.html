@@ -375,6 +375,7 @@
   var gate = document.getElementById('gate');
   if (!stored) {
     gate.style.display = 'flex';
+    if (window.setLanguage) window.setLanguage('es');
   }
   var gateLang = document.querySelectorAll('.gate-lang button');
   gateLang.forEach(function(btn) {
