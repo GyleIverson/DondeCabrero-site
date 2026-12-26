@@ -4,10 +4,6 @@ const translations = {
     gateBody: "Choose to go to the right site.",
     gateSell: "I sell goat milk",
     gateBuy: "I want goat milk",
-    gateTitle: "¿Qué buscas?",
-    gateBody: "Elige para ir al sitio correcto.",
-    gateSell: "Vendo leche de cabra",
-    gateBuy: "Quiero leche de cabra",
     title: "DondeCabrero App",
     pageTitle: "DondeCabrero App – Fresh, healthy goat milk near you",
     subtitle: "Wonderful, fresh, healthy milk.",
@@ -50,6 +46,10 @@ const translations = {
     faq3a: "Yes, it covers Guatemala City and nearby areas where cabreros are active."
   },
   es: {
+    gateTitle: "¿Qué buscas?",
+    gateBody: "Elige para ir al sitio correcto.",
+    gateSell: "Vendo leche de cabra",
+    gateBuy: "Quiero leche de cabra",
     title: "DondeCabrero App",
     pageTitle: "DondeCabrero App – Leche de cabra fresca y saludable cerca de ti",
     subtitle: "Leche fresca, rica y saludable.",
