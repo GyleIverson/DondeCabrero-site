@@ -402,6 +402,9 @@
 (function() {
   var ref = new URLSearchParams(location.search).get('ref');
   if (!ref || !/^\d+$/.test(ref)) return;
+  var seen = 'ref-logged-' + ref;
+  if (sessionStorage.getItem(seen)) return;
+  sessionStorage.setItem(seen, '1');
   if (!window.supabase) return;
   var c = window.supabase.createClient(
     'https://xxwxujiepiitgbmoxwnc.supabase.co',
