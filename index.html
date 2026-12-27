@@ -397,24 +397,23 @@
 </script>
 
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 (function() {
   var ref = new URLSearchParams(location.search).get('ref');
   if (!ref || !/^\d+$/.test(ref)) return;
-  var s = document.createElement('script');
-  s.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2';
-  s.onload = function() {
-    var c = window.supabase.createClient(
-      'https://xxwxujiepiitgbmoxwnc.supabase.co',
-      'sb_publishable_xyAhOd0DPSjzlG-cqnLFPA_fBFDf9TJ'
-    );
-    c.rpc('log_share_referral', {
-      p_ref: parseInt(ref, 10),
-      p_site: location.hostname,
-      p_user_agent: navigator.userAgent || null
-    });
-  };
-  document.head.appendChild(s);
+  if (!window.supabase) return;
+  var c = window.supabase.createClient(
+    'https://xxwxujiepiitgbmoxwnc.supabase.co',
+    'sb_publishable_xyAhOd0DPSjzlG-cqnLFPA_fBFDf9TJ'
+  );
+  c.rpc('log_share_referral', {
+    p_ref: parseInt(ref, 10),
+    p_site: location.hostname,
+    p_user_agent: navigator.userAgent || null
+  }).then(function(r) {
+    if (r.error) console.error('ref log', r.error);
+  });
 })();
 </script>
 
