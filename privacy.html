@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" href="/favicon.ico?v=20261202" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=20261202">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261202">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#6ecf9a">
   <meta charset="UTF-8">
@@ -14,7 +14,7 @@
 <body>
   <header>
     <div class="header-inner">
-      <a href="index.html"><img src="logo-edgy.svg" alt="Cabrero / DondeCabrero" class="logo"></a>
+      <a href="index.html"><img src="logo-edgy.svg" alt="Cabrero App" class="logo"></a>
       <div class="lang-switch">
         <button data-lang="es" class="active">ES</button>
         <button data-lang="en">EN</button>
@@ -29,7 +29,7 @@
     <p class="note">Última actualización: 26 de noviembre de 2026</p>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261128e"></script>
   <script>
     const privacy = {
       es: `
@@ -37,7 +37,7 @@
         <p>Solo guardamos tu ubicación si tú nos das permiso. Es para que los cabreros y las personas que quieren leche se encuentren más fácil.</p>
         <ul>
           <li><strong>Si eres cabrero:</strong> cuando estás vendiendo leche, recordamos por dónde pasas. Tú decides cuánto queremos recordar. Después de unos días se borra solo. También puedes borrar todo cuando quieras o decir “hoy no quiero que me sigan”.</li>
-          <li><strong>Si quieres comprar leche:</strong> puedes elegir si mostramos más o menos dónde estás (solo un círculo grande, no tu casa exacta) para que los cabreros sepan que hay alguien cerca. Esa información se borra rápido. También puedes usar la app sin que guardemos nada de ti.</li>
+          <li><strong>Si quieres comprar leche:</strong> puedes elegir si mostramos más o menos dónde estás (un vaso en el mapa, no tu casa exacta) para que los cabreros sepan que hay alguien cerca. Esa información se borra rápido. También puedes usar la app sin que guardemos nada de ti.</li>
         </ul>
         <p>Si entras sin crear cuenta, no pedimos tu nombre ni correo. Solo usamos un número secreto temporal para que la app funcione mientras la tengas abierta.</p>
 
@@ -59,7 +59,7 @@
         <p>We only keep your location if you say it’s okay. We do it so shepherds and people who want milk can find each other more easily.</p>
         <ul>
           <li><strong>If you are a shepherd:</strong> when you are selling milk, we remember the path you take. You choose how much we remember. After a few days it disappears by itself. You can also erase everything anytime or say “don’t follow me today”.</li>
-          <li><strong>If you want to buy milk:</strong> you can choose whether we show roughly where you are (just a big circle, not your exact house) so shepherds know someone nearby wants milk. That information goes away quickly. You can also use the app without us keeping anything about you.</li>
+          <li><strong>If you want to buy milk:</strong> you can choose whether we show roughly where you are (a cup on the map, not your exact house) so shepherds know someone nearby wants milk. That information goes away quickly. You can also use the app without us keeping anything about you.</li>
         </ul>
         <p>If you use the app without making an account, we don’t ask for your name or email. We just use a temporary secret number so the app works while you have it open.</p>
 
@@ -78,11 +78,17 @@
       `
     };
     function updatePrivacy(lang) {
-      lang = lang || localStorage.getItem('dondecabreo-lang') || 'es';
+      lang = lang || localStorage.getItem('cabrero-lang') || 'es';
       document.getElementById('privacy-title').textContent = lang === 'es' ? 'Política de Privacidad' : 'Privacy Policy';
       document.getElementById('privacy-content').innerHTML = privacy[lang];
+      const back = document.querySelector('[data-i18n="back"]');
+      if (back) back.textContent = lang === 'es' ? '← Volver' : '← Back';
     }
     window.onLangChange = updatePrivacy;
+    // Ensure buttons work even if shared script doesn't call onLangChange
+    document.querySelectorAll('.lang-switch button').forEach(btn => {
+      btn.addEventListener('click', () => updatePrivacy(btn.dataset.lang));
+    });
     document.addEventListener('DOMContentLoaded', () => updatePrivacy());
   </script>
 </body>
